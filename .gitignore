@@ -1,0 +1,4 @@
+tests/*.exe
+*.gcda
+*.gcno
+*.gcov
